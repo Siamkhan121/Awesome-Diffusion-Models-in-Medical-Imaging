@@ -58,6 +58,12 @@
 
 ## Survey Papers
 
+**3D Diffusion Models for Medical Imaging**\
+*Fida Ali, Sondos Al-Hussaini, Mujeeb Khan, and Ali Mahmoud*\
+[28th Oct., 2026][Informatics and Medicine Unlocked, 2026]\
+[[Paper](https://arxiv.org/abs/2610.26475)]
+
+
 **Generative Artificial Intelligence in Medical Imaging: Foundations, Progress, and Clinical Translation** \
 *Xuanru Zhou, Cheng Li, Shuqiang Wang, Ye Li, Tao Tan, Hairong Zheng, Shanshan Wang* \
 [07th Aug., 2025] [arXiv, 2025] \
